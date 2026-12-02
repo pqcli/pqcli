@@ -1,0 +1,3 @@
+set -e
+/usr/bin/openssl genpkey -algorithm SLH-DSA-SHA2-128s -out /home/user/pqcli/pqcli-main/benchmarks/.staging/20260920_164143/slh-dsa-sha2-128s/csr/warmup_000/private_key.pem
+/usr/bin/openssl req -new -key /home/user/pqcli/pqcli-main/benchmarks/.staging/20260920_164143/slh-dsa-sha2-128s/csr/warmup_000/private_key.pem -subj /CN=Bench-slh-dsa-sha2-128s -out /home/user/pqcli/pqcli-main/benchmarks/.staging/20260920_164143/slh-dsa-sha2-128s/csr/warmup_000/csr.pem

@@ -1,0 +1,3 @@
+set -e
+/usr/bin/openssl genpkey -algorithm EC -pkeyopt ec_paramgen_curve:P-256 -out /home/user/pqcli/pqcli-main/benchmarks/.staging/20261004_172337/ecdsa-p256/cert/warmup_000/private_key.pem
+/usr/bin/openssl req -x509 -key /home/user/pqcli/pqcli-main/benchmarks/.staging/20261004_172337/ecdsa-p256/cert/warmup_000/private_key.pem -subj /CN=Bench-ecdsa-p256 -days 365 -sha256 -out /home/user/pqcli/pqcli-main/benchmarks/.staging/20261004_172337/ecdsa-p256/cert/warmup_000/certificate.pem -config /home/user/pqcli/pqcli-main/benchmarks/.staging/20261004_172337/openssl-ca.cnf

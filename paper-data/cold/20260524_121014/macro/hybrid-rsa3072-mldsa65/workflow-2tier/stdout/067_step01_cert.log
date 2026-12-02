@@ -1,0 +1,9 @@
+Certificate and key saved successfully!
+  Subject:    CN=CA-hybrid-rsa3072-mldsa65
+  Issuer:     CN=CA-hybrid-rsa3072-mldsa65
+  Serial:     31D05DF8B188CF08ACB3FF3615B8C542
+  Algorithm:  SHA384WITHRSA
+  Not Before: Sun May 24 08:10:31 CEST 2026
+  Not After:  Tue May 25 08:10:31 CEST 2027
+  Files:      /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/hybrid-rsa3072-mldsa65/wf2_ca_certificate.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/hybrid-rsa3072-mldsa65/wf2_ca_private_key.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/hybrid-rsa3072-mldsa65/wf2_ca_public_key.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/hybrid-rsa3072-mldsa65/wf2_ca_alt_private_key.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/hybrid-rsa3072-mldsa65/wf2_ca_alt_public_key.pem
+  View:       pqcli view /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/hybrid-rsa3072-mldsa65/wf2_ca_certificate.pem

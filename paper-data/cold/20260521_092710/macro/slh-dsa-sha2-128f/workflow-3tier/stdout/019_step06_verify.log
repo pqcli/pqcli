@@ -1,0 +1,11 @@
+Chain verification:
+  Trust anchor: CN=W3Root-slh-dsa-sha2-128f
+  Intermediate: CN=W3Int-slh-dsa-sha2-128f
+  Leaf:         CN=W3Leaf-slh-dsa-sha2-128f
+
+LINK 1 (trust self-sig):            OK
+LINK 2 (intermediate <- trust):     OK
+LINK 3 (leaf <- intermediate):      OK
+
+Chain verification: PASSED
+Revocation: not checked (out of scope)

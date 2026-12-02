@@ -1,0 +1,14 @@
+# started on Sun May 24 13:13:21 2026
+
+
+ Performance counter stats for 'java -Xms256m -Xmx512m -XX:+UseG1GC -jar /home/user/pqcli/pqcli-main/target/pqcli-0.1.0.jar verify -in /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/rsa3072/wf2_signed_certificate.pem -CAfile /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/rsa3072/wf2_ca_certificate.pem':
+
+          3,557.29 msec task-clock                       #    0.991 CPUs utilized             
+          3,557.15 msec cpu-clock                        #    0.991 CPUs utilized             
+
+       3.588159126 seconds time elapsed
+
+       3.305546000 seconds user
+       0.257133000 seconds sys
+
+

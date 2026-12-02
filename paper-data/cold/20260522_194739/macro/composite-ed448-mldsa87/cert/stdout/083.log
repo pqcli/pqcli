@@ -1,0 +1,9 @@
+Certificate and key saved successfully!
+  Subject:    CN=Bench-composite-ed448-mldsa87
+  Issuer:     CN=Bench-composite-ed448-mldsa87
+  Serial:     224362F1A6E310DDCDFEAC54C6CBC8C9
+  Algorithm:  MLDSA87-Ed448-SHAKE256
+  Not Before: Fri May 22 10:59:54 CEST 2026
+  Not After:  Sun May 23 10:59:54 CEST 2027
+  Files:      /home/user/pqcli/pqcli-main/benchmarks/.staging/20260522_194739/composite-ed448-mldsa87/cert_certificate.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260522_194739/composite-ed448-mldsa87/cert_private_key.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260522_194739/composite-ed448-mldsa87/cert_public_key.pem
+  View:       pqcli view /home/user/pqcli/pqcli-main/benchmarks/.staging/20260522_194739/composite-ed448-mldsa87/cert_certificate.pem

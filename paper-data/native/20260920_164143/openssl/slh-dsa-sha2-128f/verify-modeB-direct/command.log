@@ -1,0 +1,1 @@
+/usr/bin/openssl verify -CAfile /home/user/pqcli/pqcli-main/benchmarks/.staging/20260920_164143/slh-dsa-sha2-128f/pregeneration/dr_cert.pem /home/user/pqcli/pqcli-main/benchmarks/.staging/20260920_164143/slh-dsa-sha2-128f/pregeneration/dl_cert.pem

@@ -1,0 +1,9 @@
+Certificate and key saved successfully!
+  Subject:    CN=CA-slh-dsa-sha2-128s
+  Issuer:     CN=CA-slh-dsa-sha2-128s
+  Serial:     540D8D4C060555C795ED3093938218C6
+  Algorithm:  SLH-DSA
+  Not Before: Fri May 22 06:27:12 CEST 2026
+  Not After:  Sun May 23 06:27:12 CEST 2027
+  Files:      /home/user/pqcli/pqcli-main/benchmarks/.staging/20260522_194739/slh-dsa-sha2-128s/wf2_ca_certificate.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260522_194739/slh-dsa-sha2-128s/wf2_ca_private_key.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260522_194739/slh-dsa-sha2-128s/wf2_ca_public_key.pem
+  View:       pqcli view /home/user/pqcli/pqcli-main/benchmarks/.staging/20260522_194739/slh-dsa-sha2-128s/wf2_ca_certificate.pem

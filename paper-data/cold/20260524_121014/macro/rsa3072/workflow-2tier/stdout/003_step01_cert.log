@@ -1,0 +1,9 @@
+Certificate and key saved successfully!
+  Subject:    CN=CA-rsa3072
+  Issuer:     CN=CA-rsa3072
+  Serial:     CF3D82ED321EDDF83FC0AC00156FB437
+  Algorithm:  SHA384WITHRSA
+  Not Before: Sat May 23 13:14:38 CEST 2026
+  Not After:  Mon May 24 13:14:38 CEST 2027
+  Files:      /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/rsa3072/wf2_ca_certificate.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/rsa3072/wf2_ca_private_key.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/rsa3072/wf2_ca_public_key.pem
+  View:       pqcli view /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/rsa3072/wf2_ca_certificate.pem

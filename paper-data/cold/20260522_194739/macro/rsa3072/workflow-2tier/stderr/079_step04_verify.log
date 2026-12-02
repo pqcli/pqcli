@@ -1,0 +1,9 @@
+[TIMING] main() entry                                  +3 ms
+[TIMING] CommandLine constructed (all subcommands loaded) +704 ms
+[TIMING] VerifyCommand.call() entered                  +765 ms
+[TIMING] setupProvider() entered                       +773 ms
+[TIMING] BC provider registered                        +2765 ms
+[TIMING] BCPQC provider registered                     +2877 ms
+[TIMING] command body start                            +2878 ms
+[TIMING] VerifyCommand.call() returning (success)      +3600 ms
+[TIMING] execute() returned                            +3601 ms

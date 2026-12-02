@@ -1,0 +1,23 @@
+	Command being timed: "perf stat -e task-clock,cpu-clock --output /home/user/bench/tmp/perf_7921455248610948.txt -- java -Xms256m -Xmx512m -XX:+UseG1GC -jar /home/user/pqcli/pqcli-main/target/pqcli-0.1.0.jar sign -csr /home/user/pqcli/pqcli-main/benchmarks/.staging/20260521_092710/dual-pqc-primary/leaf_csr_csr.pem -CAcert /home/user/pqcli/pqcli-main/benchmarks/.staging/20260521_092710/dual-pqc-primary/int_certificate.pem -CAkey /home/user/pqcli/pqcli-main/benchmarks/.staging/20260521_092710/dual-pqc-primary/int_csr_private_key.pem --profile leaf --related-cert-test-extension /home/user/pqcli/pqcli-main/benchmarks/.staging/20260521_092710/dual-pqc-primary/ref_certificate.pem -out /home/user/pqcli/pqcli-main/benchmarks/.staging/20260521_092710/dual-pqc-primary/bench_s2"
+	User time (seconds): 3.45
+	System time (seconds): 0.23
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.70
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 130924
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 21156
+	Voluntary context switches: 2520
+	Involuntary context switches: 1961
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 40
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

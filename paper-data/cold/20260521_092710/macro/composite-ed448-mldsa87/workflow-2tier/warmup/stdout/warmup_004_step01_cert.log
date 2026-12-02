@@ -1,0 +1,9 @@
+Certificate and key saved successfully!
+  Subject:    CN=CA-composite-ed448-mldsa87
+  Issuer:     CN=CA-composite-ed448-mldsa87
+  Serial:     DCDD2FAC79F74A6CB82D78DB0D9706C2
+  Algorithm:  MLDSA87-Ed448-SHAKE256
+  Not Before: Thu May 21 01:06:11 CEST 2026
+  Not After:  Sat May 22 01:06:11 CEST 2027
+  Files:      /home/user/pqcli/pqcli-main/benchmarks/.staging/20260521_092710/composite-ed448-mldsa87/wf2_ca_certificate.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260521_092710/composite-ed448-mldsa87/wf2_ca_private_key.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260521_092710/composite-ed448-mldsa87/wf2_ca_public_key.pem
+  View:       pqcli view /home/user/pqcli/pqcli-main/benchmarks/.staging/20260521_092710/composite-ed448-mldsa87/wf2_ca_certificate.pem

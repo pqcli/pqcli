@@ -1,0 +1,9 @@
+[TIMING] main() entry                                  +6 ms
+[TIMING] CommandLine constructed (all subcommands loaded) +666 ms
+[TIMING] SignCommand.call() entered                    +738 ms
+[TIMING] setupProvider() entered                       +745 ms
+[TIMING] BC provider registered                        +2570 ms
+[TIMING] BCPQC provider registered                     +2663 ms
+[TIMING] command body start                            +2672 ms
+Error: CSR contains hybrid alt content but -CAaltkey was not provided.
+[TIMING] execute() returned                            +3247 ms

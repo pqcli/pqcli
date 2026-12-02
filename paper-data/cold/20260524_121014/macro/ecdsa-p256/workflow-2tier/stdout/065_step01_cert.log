@@ -1,0 +1,9 @@
+Certificate and key saved successfully!
+  Subject:    CN=CA-ecdsa-p256
+  Issuer:     CN=CA-ecdsa-p256
+  Serial:     A21AE438568E63DE930D0FB21E734D19
+  Algorithm:  SHA256WITHECDSA
+  Not Before: Sat May 23 15:42:16 CEST 2026
+  Not After:  Mon May 24 15:42:16 CEST 2027
+  Files:      /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/ecdsa-p256/wf2_ca_certificate.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/ecdsa-p256/wf2_ca_private_key.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/ecdsa-p256/wf2_ca_public_key.pem
+  View:       pqcli view /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/ecdsa-p256/wf2_ca_certificate.pem

@@ -1,0 +1,14 @@
+# started on Mon May 25 04:31:34 2026
+
+
+ Performance counter stats for 'java -Xms256m -Xmx512m -XX:+UseG1GC -jar /home/user/pqcli/pqcli-main/target/pqcli-0.1.0.jar csr -newkey Ed448_ML-DSA:87 -subj /CN=W3Int-composite-ed448-mldsa87 -out /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/composite-ed448-mldsa87/wf3_int_csr':
+
+          3,259.44 msec task-clock                       #    0.995 CPUs utilized             
+          3,259.32 msec cpu-clock                        #    0.995 CPUs utilized             
+
+       3.275405113 seconds time elapsed
+
+       3.132554000 seconds user
+       0.134528000 seconds sys
+
+

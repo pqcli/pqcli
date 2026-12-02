@@ -1,0 +1,9 @@
+Certificate and key saved successfully!
+  Subject:    CN=CA-ed25519
+  Issuer:     CN=CA-ed25519
+  Serial:     414C7E47AB39D852FA9E09F77D0165F0
+  Algorithm:  Ed25519
+  Not Before: Sat May 23 17:26:41 CEST 2026
+  Not After:  Mon May 24 17:26:41 CEST 2027
+  Files:      /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/ed25519/wf2_ca_certificate.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/ed25519/wf2_ca_private_key.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/ed25519/wf2_ca_public_key.pem
+  View:       pqcli view /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/ed25519/wf2_ca_certificate.pem

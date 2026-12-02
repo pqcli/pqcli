@@ -1,0 +1,14 @@
+Chain verification:
+  Trust anchor: CN=CVRoot-hybrid-ecdsa-p256-mldsa65
+  Intermediate: CN=CVInt-hybrid-ecdsa-p256-mldsa65
+  Leaf:         CN=CVLeaf-hybrid-ecdsa-p256-mldsa65
+
+LINK 1 (trust self-sig):            OK
+LINK 2  (CN=CVInt-hybrid-ecdsa-p256-mldsa65 <- CN=CVRoot-hybrid-ecdsa-p256-mldsa65): OK
+LINK 3  (CN=CVLeaf-hybrid-ecdsa-p256-mldsa65 <- CN=CVInt-hybrid-ecdsa-p256-mldsa65): OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+
+Chain verification: PASSED
+Revocation: not checked (out of scope)

@@ -1,0 +1,9 @@
+[TIMING] main() entry                                  +9 ms
+[TIMING] CommandLine constructed (all subcommands loaded) +708 ms
+[TIMING] CertificateGenerator.call() entered           +789 ms
+[TIMING] setupProvider() entered                       +798 ms
+[TIMING] BC provider registered                        +2583 ms
+[TIMING] BCPQC provider registered                     +2688 ms
+[TIMING] command body start                            +2693 ms
+[TIMING] CertificateGenerator.call() returning (success) +3329 ms
+[TIMING] execute() returned                            +3331 ms

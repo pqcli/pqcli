@@ -1,0 +1,9 @@
+Certificate and key saved successfully!
+  Subject:    CN=W3Root-rsa3072
+  Issuer:     CN=W3Root-rsa3072
+  Serial:     5FF5E2687817E11D0B3A3E1EFB93909
+  Algorithm:  SHA384WITHRSA
+  Not Before: Sat May 23 14:26:53 CEST 2026
+  Not After:  Mon May 24 14:26:53 CEST 2027
+  Files:      /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/rsa3072/wf3_root_certificate.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/rsa3072/wf3_root_private_key.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/rsa3072/wf3_root_public_key.pem
+  View:       pqcli view /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/rsa3072/wf3_root_certificate.pem

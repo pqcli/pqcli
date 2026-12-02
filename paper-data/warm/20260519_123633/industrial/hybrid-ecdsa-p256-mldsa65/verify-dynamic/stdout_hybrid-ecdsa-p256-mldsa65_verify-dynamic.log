@@ -1,0 +1,318 @@
+[BENCH] pregen: hybrid-ecdsa-p256-mldsa65/verify-dynamic
+[BENCH] starting verify-dynamic: warmup=5 iterations=100
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+LINK 3 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 1 hybrid alt-sig (trust self-sig):    OK
+[BENCH] done: hybrid-ecdsa-p256-mldsa65/verify-dynamic

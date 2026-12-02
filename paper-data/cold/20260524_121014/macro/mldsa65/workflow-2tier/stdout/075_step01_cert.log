@@ -1,0 +1,9 @@
+Certificate and key saved successfully!
+  Subject:    CN=CA-mldsa65
+  Issuer:     CN=CA-mldsa65
+  Serial:     BA79C00205EAA25E5E503D4C56A7EC32
+  Algorithm:  ML-DSA-65
+  Not Before: Sat May 23 19:00:45 CEST 2026
+  Not After:  Mon May 24 19:00:45 CEST 2027
+  Files:      /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/mldsa65/wf2_ca_certificate.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/mldsa65/wf2_ca_private_key.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/mldsa65/wf2_ca_public_key.pem
+  View:       pqcli view /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/mldsa65/wf2_ca_certificate.pem

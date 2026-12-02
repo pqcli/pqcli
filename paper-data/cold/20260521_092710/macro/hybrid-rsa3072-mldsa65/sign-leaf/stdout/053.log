@@ -1,0 +1,15 @@
+Signed certificate saved successfully!
+  Subject:    CN=SignEE-hybrid-rsa3072-mldsa65
+  Issuer:     CN=SignCA-hybrid-rsa3072-mldsa65
+  Serial:     DCEE6D28C3E3B40D607DF94620677ADC
+  Algorithm:  SHA384withRSA
+  Alt Sig Alg: ML-DSA-65
+  Type:       Hybrid (X.509 alt-signature extensions 2.5.29.72/73/74)
+  NOTE: Alt-signature extensions (OIDs 2.5.29.72/73/74) are defined in
+        ITU-T X.509 / ISO/IEC 9594-8 (alternate-signature mechanism).
+        Not the same as the composite-signatures IETF draft.
+        Verified with BC-specific API only (not portable JCA behavior).
+  Not Before: Fri May 22 04:33:57 CEST 2026
+  Not After:  Sat May 22 04:33:57 CEST 2027
+  File:       /home/user/pqcli/pqcli-main/benchmarks/.staging/20260521_092710/hybrid-rsa3072-mldsa65/signed_certificate.pem
+  View:       pqcli view /home/user/pqcli/pqcli-main/benchmarks/.staging/20260521_092710/hybrid-rsa3072-mldsa65/signed_certificate.pem

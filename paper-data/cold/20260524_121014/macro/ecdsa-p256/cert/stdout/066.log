@@ -1,0 +1,9 @@
+Certificate and key saved successfully!
+  Subject:    CN=Bench-ecdsa-p256
+  Issuer:     CN=Bench-ecdsa-p256
+  Serial:     CCC31C446F33A9061D96C84216F6504D
+  Algorithm:  SHA256WITHECDSA
+  Not Before: Sat May 23 14:58:59 CEST 2026
+  Not After:  Mon May 24 14:58:59 CEST 2027
+  Files:      /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/ecdsa-p256/cert_certificate.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/ecdsa-p256/cert_private_key.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/ecdsa-p256/cert_public_key.pem
+  View:       pqcli view /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/ecdsa-p256/cert_certificate.pem

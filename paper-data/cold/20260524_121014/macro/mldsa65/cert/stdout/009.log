@@ -1,0 +1,9 @@
+Certificate and key saved successfully!
+  Subject:    CN=Bench-mldsa65
+  Issuer:     CN=Bench-mldsa65
+  Serial:     DEC39900B207E960CED434A2CEE6B9DC
+  Algorithm:  ML-DSA-65
+  Not Before: Sat May 23 18:11:01 CEST 2026
+  Not After:  Mon May 24 18:11:01 CEST 2027
+  Files:      /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/mldsa65/cert_certificate.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/mldsa65/cert_private_key.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/mldsa65/cert_public_key.pem
+  View:       pqcli view /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/mldsa65/cert_certificate.pem

@@ -1,0 +1,11 @@
+CSR and key saved successfully!
+  Subject:    CN=DualStage3-dual-pqc-primary
+  Algorithm:  ML-DSA-65
+  Files:      /home/user/pqcli/pqcli-main/benchmarks/.staging/20260522_194739/dual-pqc-primary/bench_s3csr_csr.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260522_194739/dual-pqc-primary/bench_s3csr_private_key.pem
+relatedCertRequest attribute added (RFC 9763 Stage 3)
+  OID:    1.2.840.113549.1.9.16.2.60
+  certID: issuer=CN=DualRef-dual-pqc-primary  serial=FEEA6B43D035252A0FD0035A1FDE69E8
+  URI:    https://bench.example/ref
+  PoP:    included
+NOTE: CA-side PoP verification and RelatedCertificate extension issuance (RFC 9763 Stage 4) happen
+      in pqcli sign --related-cert, not in this command.

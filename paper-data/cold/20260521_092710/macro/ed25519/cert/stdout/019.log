@@ -1,0 +1,9 @@
+Certificate and key saved successfully!
+  Subject:    CN=Bench-ed25519
+  Issuer:     CN=Bench-ed25519
+  Serial:     3E1FC532B653D8B1ECCADB1D923A66C0
+  Algorithm:  Ed25519
+  Not Before: Wed May 20 13:44:38 CEST 2026
+  Not After:  Fri May 21 13:44:38 CEST 2027
+  Files:      /home/user/pqcli/pqcli-main/benchmarks/.staging/20260521_092710/ed25519/cert_certificate.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260521_092710/ed25519/cert_private_key.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260521_092710/ed25519/cert_public_key.pem
+  View:       pqcli view /home/user/pqcli/pqcli-main/benchmarks/.staging/20260521_092710/ed25519/cert_certificate.pem

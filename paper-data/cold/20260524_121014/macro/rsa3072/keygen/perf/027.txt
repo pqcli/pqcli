@@ -1,0 +1,14 @@
+# started on Sun May 24 12:16:30 2026
+
+
+ Performance counter stats for 'java -Xms256m -Xmx512m -XX:+UseG1GC -jar /home/user/pqcli/pqcli-main/target/pqcli-0.1.0.jar key -newkey RSA:3072 -out /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/rsa3072/key':
+
+          5,862.95 msec task-clock                       #    0.991 CPUs utilized             
+          5,862.79 msec cpu-clock                        #    0.991 CPUs utilized             
+
+       5.915057542 seconds time elapsed
+
+       5.592815000 seconds user
+       0.294983000 seconds sys
+
+

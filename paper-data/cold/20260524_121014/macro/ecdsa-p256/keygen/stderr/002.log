@@ -1,0 +1,9 @@
+[TIMING] main() entry                                  +1 ms
+[TIMING] CommandLine constructed (all subcommands loaded) +637 ms
+[TIMING] KeyGenerator.call() entered                   +715 ms
+[TIMING] setupProvider() entered                       +720 ms
+[TIMING] BC provider registered                        +2476 ms
+[TIMING] BCPQC provider registered                     +2584 ms
+[TIMING] command body start                            +2590 ms
+[TIMING] KeyGenerator.call() returning (success)       +2781 ms
+[TIMING] execute() returned                            +2783 ms

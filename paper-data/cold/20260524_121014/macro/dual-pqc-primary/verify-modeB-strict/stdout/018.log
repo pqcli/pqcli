@@ -1,0 +1,11 @@
+Chain verification:
+  Trust anchor: CN=DualCA-dual-pqc-primary
+  Intermediate: CN=DualInt-dual-pqc-primary
+  Leaf:         CN=DualStage3-dual-pqc-primary
+
+LINK 1 (trust self-sig):            OK
+LINK 2 (intermediate <- trust):     OK
+LINK 3 (leaf <- intermediate):      OK
+
+Chain verification: PASSED
+Revocation: not checked (out of scope)

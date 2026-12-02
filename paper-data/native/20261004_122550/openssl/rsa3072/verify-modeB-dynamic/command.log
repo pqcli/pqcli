@@ -1,0 +1,1 @@
+/usr/bin/openssl verify -CAfile /home/user/pqcli/pqcli-main/benchmarks/.staging/20261004_122550/rsa3072/pregeneration/cr_cert.pem -untrusted /home/user/pqcli/pqcli-main/benchmarks/.staging/20261004_122550/rsa3072/pregeneration/ci_cert.pem /home/user/pqcli/pqcli-main/benchmarks/.staging/20261004_122550/rsa3072/pregeneration/cl_cert.pem

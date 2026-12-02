@@ -1,0 +1,9 @@
+[TIMING] main() entry                                  +2 ms
+[TIMING] CommandLine constructed (all subcommands loaded) +701 ms
+[TIMING] CSRCommand.call() entered                     +773 ms
+[TIMING] setupProvider() entered                       +785 ms
+[TIMING] BC provider registered                        +2594 ms
+[TIMING] BCPQC provider registered                     +2679 ms
+[TIMING] command body start                            +2687 ms
+[TIMING] CSRCommand.call() returning (success)         +6428 ms
+[TIMING] execute() returned                            +6429 ms

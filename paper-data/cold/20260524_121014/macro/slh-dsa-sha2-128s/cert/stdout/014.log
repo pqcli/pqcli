@@ -1,0 +1,9 @@
+Certificate and key saved successfully!
+  Subject:    CN=Bench-slh-dsa-sha2-128s
+  Issuer:     CN=Bench-slh-dsa-sha2-128s
+  Serial:     3904C5EFAC58673F238E11B0FCC3AB39
+  Algorithm:  SLH-DSA
+  Not Before: Sat May 23 21:45:58 CEST 2026
+  Not After:  Mon May 24 21:45:58 CEST 2027
+  Files:      /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/slh-dsa-sha2-128s/cert_certificate.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/slh-dsa-sha2-128s/cert_private_key.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/slh-dsa-sha2-128s/cert_public_key.pem
+  View:       pqcli view /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/slh-dsa-sha2-128s/cert_certificate.pem

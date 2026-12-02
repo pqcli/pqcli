@@ -1,0 +1,15 @@
+Signed certificate saved successfully!
+  Subject:    CN=EE-hybrid-ecdsa-p256-mldsa65
+  Issuer:     CN=CA-hybrid-ecdsa-p256-mldsa65
+  Serial:     6203C1D6BF3CD85A0106BD7990DCD951
+  Algorithm:  SHA256withECDSA
+  Alt Sig Alg: ML-DSA-65
+  Type:       Hybrid (X.509 alt-signature extensions 2.5.29.72/73/74)
+  NOTE: Alt-signature extensions (OIDs 2.5.29.72/73/74) are defined in
+        ITU-T X.509 / ISO/IEC 9594-8 (alternate-signature mechanism).
+        Not the same as the composite-signatures IETF draft.
+        Verified with BC-specific API only (not portable JCA behavior).
+  Not Before: Fri May 22 07:24:22 CEST 2026
+  Not After:  Sat May 22 07:24:22 CEST 2027
+  File:       /home/user/pqcli/pqcli-main/benchmarks/.staging/20260521_092710/hybrid-ecdsa-p256-mldsa65/wf2_signed_certificate.pem
+  View:       pqcli view /home/user/pqcli/pqcli-main/benchmarks/.staging/20260521_092710/hybrid-ecdsa-p256-mldsa65/wf2_signed_certificate.pem

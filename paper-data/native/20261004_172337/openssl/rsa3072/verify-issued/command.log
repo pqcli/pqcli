@@ -1,0 +1,1 @@
+/usr/bin/openssl verify -CAfile /home/user/pqcli/pqcli-main/benchmarks/.staging/20261004_172337/rsa3072/pregeneration/vca_cert.pem /home/user/pqcli/pqcli-main/benchmarks/.staging/20261004_172337/rsa3072/pregeneration/vleaf_cert.pem

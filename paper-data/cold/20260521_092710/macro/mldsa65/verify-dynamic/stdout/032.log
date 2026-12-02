@@ -1,0 +1,11 @@
+Chain verification:
+  Trust anchor: CN=CVRoot-mldsa65
+  Intermediate: CN=CVInt-mldsa65
+  Leaf:         CN=CVLeaf-mldsa65
+
+LINK 1 (trust self-sig):            OK
+LINK 2  (CN=CVInt-mldsa65 <- CN=CVRoot-mldsa65   ): OK
+LINK 3  (CN=CVLeaf-mldsa65 <- CN=CVInt-mldsa65   ): OK
+
+Chain verification: PASSED
+Revocation: not checked (out of scope)

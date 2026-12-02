@@ -1,0 +1,9 @@
+Certificate and key saved successfully!
+  Subject:    CN=CA-composite-rsa3072-mldsa65
+  Issuer:     CN=CA-composite-rsa3072-mldsa65
+  Serial:     EA631BF69F0A2286E9CE4F1286674A6C
+  Algorithm:  MLDSA65-RSA3072-PSS-SHA512
+  Not Before: Sun May 24 01:54:32 CEST 2026
+  Not After:  Tue May 25 01:54:32 CEST 2027
+  Files:      /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/composite-rsa3072-mldsa65/wf2_ca_certificate.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/composite-rsa3072-mldsa65/wf2_ca_private_key.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/composite-rsa3072-mldsa65/wf2_ca_public_key.pem
+  View:       pqcli view /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/composite-rsa3072-mldsa65/wf2_ca_certificate.pem

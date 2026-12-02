@@ -1,0 +1,9 @@
+Certificate and key saved successfully!
+  Subject:    CN=Bench-rsa3072
+  Issuer:     CN=Bench-rsa3072
+  Serial:     4B1E8B8081EEE30BD676D4E7B4293F5C
+  Algorithm:  SHA384WITHRSA
+  Not Before: Sat May 23 12:37:28 CEST 2026
+  Not After:  Mon May 24 12:37:28 CEST 2027
+  Files:      /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/rsa3072/cert_certificate.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/rsa3072/cert_private_key.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/rsa3072/cert_public_key.pem
+  View:       pqcli view /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/rsa3072/cert_certificate.pem

@@ -1,0 +1,13 @@
+  relatedCertRequest PoP: OK
+  locationInfo URI:       https://bench.example/ref
+Signed certificate saved successfully!
+  Subject:    CN=DualStage3-dual-pqc-primary
+  Issuer:     CN=DualInt-dual-pqc-primary
+  Serial:     5AEB11A50D56FC7B4B51A29190B1899A
+  Algorithm:  ML-DSA-65
+  Not Before: Sat May 23 22:05:38 CEST 2026
+  Not After:  Sun May 23 22:05:38 CEST 2027
+  File:       /home/user/pqcli/pqcli-main/benchmarks/.staging/20260522_194739/dual-pqc-primary/bench_s4_certificate.pem
+  View:       pqcli view /home/user/pqcli/pqcli-main/benchmarks/.staging/20260522_194739/dual-pqc-primary/bench_s4_certificate.pem
+  RelatedCertificate extension included (RFC 9763 Stage 4).
+  RFC 9763-compliant issuance path completed.

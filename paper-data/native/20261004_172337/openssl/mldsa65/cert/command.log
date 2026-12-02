@@ -1,0 +1,3 @@
+set -e
+/usr/bin/openssl genpkey -algorithm ml-dsa-65 -out /home/user/pqcli/pqcli-main/benchmarks/.staging/20261004_172337/mldsa65/cert/warmup_000/private_key.pem
+/usr/bin/openssl req -x509 -key /home/user/pqcli/pqcli-main/benchmarks/.staging/20261004_172337/mldsa65/cert/warmup_000/private_key.pem -subj /CN=Bench-mldsa65 -days 365 -out /home/user/pqcli/pqcli-main/benchmarks/.staging/20261004_172337/mldsa65/cert/warmup_000/certificate.pem -config /home/user/pqcli/pqcli-main/benchmarks/.staging/20261004_172337/openssl-ca.cnf

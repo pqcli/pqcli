@@ -1,0 +1,9 @@
+Certificate and key saved successfully!
+  Subject:    CN=W3Root-ed25519
+  Issuer:     CN=W3Root-ed25519
+  Serial:     4660A59D30A5E325A928053C24832E6A
+  Algorithm:  Ed25519
+  Not Before: Sat May 23 17:36:06 CEST 2026
+  Not After:  Mon May 24 17:36:06 CEST 2027
+  Files:      /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/ed25519/wf3_root_certificate.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/ed25519/wf3_root_private_key.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/ed25519/wf3_root_public_key.pem
+  View:       pqcli view /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/ed25519/wf3_root_certificate.pem

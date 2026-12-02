@@ -1,0 +1,10 @@
+Primary Signature: OK
+  Subject:  CN=EE-hybrid-ecdsa-p256-mldsa65
+  Issuer:   CN=CA-hybrid-ecdsa-p256-mldsa65
+  Sig Alg:  SHA256WITHECDSA
+Alt Signature:     OK
+  Alt Pub Key:  ML-DSA-65 (subject) / verified via CA cert alt key
+  Alt Sig Alg:  ML-DSA-65  (OID: 2.16.840.1.101.3.4.3.18)
+  NOTE: Verified using BC-specific public API, not JCA.
+        OIDs 2.5.29.72/73/74 are X.509 alternate-signature extension OIDs
+        (ITU-T X.509 / ISO/IEC 9594-8). Not the composite-signatures draft.

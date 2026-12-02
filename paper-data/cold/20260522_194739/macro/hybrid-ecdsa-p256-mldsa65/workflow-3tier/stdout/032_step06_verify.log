@@ -1,0 +1,14 @@
+Chain verification:
+  Trust anchor: CN=W3Root-hybrid-ecdsa-p256-mldsa65
+  Intermediate: CN=W3Int-hybrid-ecdsa-p256-mldsa65
+  Leaf:         CN=W3Leaf-hybrid-ecdsa-p256-mldsa65
+
+LINK 1 (trust self-sig):            OK
+LINK 2 (intermediate <- trust):     OK
+LINK 3 (leaf <- intermediate):      OK
+LINK 1 hybrid alt-sig:    OK
+LINK 2 hybrid alt-sig:    OK
+LINK 3 hybrid alt-sig:    OK
+
+Chain verification: PASSED
+Revocation: not checked (out of scope)

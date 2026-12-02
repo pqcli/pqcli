@@ -1,0 +1,11 @@
+Signed certificate saved successfully!
+  Subject:    CN=DualLeaf-dual-classical-primary
+  Issuer:     CN=DualInt-dual-classical-primary
+  Serial:     FFD5656DE5FDEB17B3B6ACC93AD215AD
+  Algorithm:  SHA384withRSA
+  Not Before: Mon May 25 12:56:21 CEST 2026
+  Not After:  Tue May 25 12:56:21 CEST 2027
+  File:       /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/dual-classical-primary/bench_s2_certificate.pem
+  View:       pqcli view /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/dual-classical-primary/bench_s2_certificate.pem
+NOTE: RelatedCertificate extension added (test mode — hash binding only).
+      No relatedCertRequest PoP was verified. NOT RFC 9763-compliant issuance.

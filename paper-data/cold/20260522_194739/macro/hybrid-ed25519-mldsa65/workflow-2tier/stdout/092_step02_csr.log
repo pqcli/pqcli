@@ -1,0 +1,9 @@
+CSR and key saved successfully!
+  Subject:    CN=EE-hybrid-ed25519-mldsa65
+  Type:       Hybrid CSR
+  Primary:    Ed25519
+  Alt algo:   ML-DSA-65
+  Files:      /home/user/pqcli/pqcli-main/benchmarks/.staging/20260522_194739/hybrid-ed25519-mldsa65/wf2_ee_csr.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260522_194739/hybrid-ed25519-mldsa65/wf2_ee_private_key.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260522_194739/hybrid-ed25519-mldsa65/wf2_ee_alt_private_key.pem
+  NOTE: Hybrid CSR uses BC-specific alt-* attribute encoding.
+        No widely adopted standard defines this format.
+        Parsers without BC hybrid support may ignore the alt content.

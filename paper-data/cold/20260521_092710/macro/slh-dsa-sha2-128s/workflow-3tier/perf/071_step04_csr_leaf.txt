@@ -1,0 +1,14 @@
+# started on Thu May 21 21:25:35 2026
+
+
+ Performance counter stats for 'java -Xms256m -Xmx512m -XX:+UseG1GC -jar /home/user/pqcli/pqcli-main/target/pqcli-0.1.0.jar csr -newkey SLH-DSA:128s -subj /CN=W3Leaf-slh-dsa-sha2-128s -out /home/user/pqcli/pqcli-main/benchmarks/.staging/20260521_092710/slh-dsa-sha2-128s/wf3_leaf_csr':
+
+          6,957.92 msec task-clock                       #    0.994 CPUs utilized             
+          6,957.82 msec cpu-clock                        #    0.994 CPUs utilized             
+
+       7.001306349 seconds time elapsed
+
+       6.616963000 seconds user
+       0.350254000 seconds sys
+
+

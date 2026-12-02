@@ -1,0 +1,9 @@
+Certificate and key saved successfully!
+  Subject:    CN=Bench-composite-rsa3072-mldsa65
+  Issuer:     CN=Bench-composite-rsa3072-mldsa65
+  Serial:     DB7BF51172F8C92CBF64DADB0A344D73
+  Algorithm:  MLDSA65-RSA3072-PSS-SHA512
+  Not Before: Sun May 24 00:56:53 CEST 2026
+  Not After:  Tue May 25 00:56:53 CEST 2027
+  Files:      /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/composite-rsa3072-mldsa65/cert_certificate.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/composite-rsa3072-mldsa65/cert_private_key.pem, /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/composite-rsa3072-mldsa65/cert_public_key.pem
+  View:       pqcli view /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/composite-rsa3072-mldsa65/cert_certificate.pem

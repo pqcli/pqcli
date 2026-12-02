@@ -1,0 +1,14 @@
+# started on Sun May 24 15:05:36 2026
+
+
+ Performance counter stats for 'java -Xms256m -Xmx512m -XX:+UseG1GC -jar /home/user/pqcli/pqcli-main/target/pqcli-0.1.0.jar csr -newkey EC:secp256r1 -subj /CN=Bench-ecdsa-p256 -out /home/user/pqcli/pqcli-main/benchmarks/.staging/20260524_121014/ecdsa-p256/csr':
+
+          3,113.41 msec task-clock                       #    0.986 CPUs utilized             
+          3,113.09 msec cpu-clock                        #    0.986 CPUs utilized             
+
+       3.156691548 seconds time elapsed
+
+       2.874020000 seconds user
+       0.257462000 seconds sys
+
+

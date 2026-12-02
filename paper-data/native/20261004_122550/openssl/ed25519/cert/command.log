@@ -1,0 +1,3 @@
+set -e
+/usr/bin/openssl genpkey -algorithm ed25519 -out /home/user/pqcli/pqcli-main/benchmarks/.staging/20261004_122550/ed25519/cert/warmup_000/private_key.pem
+/usr/bin/openssl req -x509 -key /home/user/pqcli/pqcli-main/benchmarks/.staging/20261004_122550/ed25519/cert/warmup_000/private_key.pem -subj /CN=Bench-ed25519 -days 365 -out /home/user/pqcli/pqcli-main/benchmarks/.staging/20261004_122550/ed25519/cert/warmup_000/certificate.pem -config /home/user/pqcli/pqcli-main/benchmarks/.staging/20261004_122550/openssl-ca.cnf

@@ -1,0 +1,13 @@
+RFC 9763 RelatedCertificate hash-binding check
+  In cert:      CN=DualLeaf-dual-classical-primary
+  Related cert: CN=DualRef-dual-classical-primary
+
+Binding (-in → related):
+  Hash Alg:  SHA-256  (OID: 2.16.840.1.101.3.4.2.1)
+  Expected:  ea93f942fe9c15545e011851165b6a977243ae4b2eec839a73a063ba34523815  (32 bytes)
+  Actual:    ea93f942fe9c15545e011851165b6a977243ae4b2eec839a73a063ba34523815  (32 bytes)
+  Result:    OK
+
+NOTE: This verifies only the hash binding.
+      No relatedCertRequest PoP was verified (Stage 2 test mode only).
+      Chain validity: verify each cert separately with -CAfile or -chain/-trust.

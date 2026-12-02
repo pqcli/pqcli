@@ -1,0 +1,23 @@
+	Command being timed: "java -Xms256m -Xmx512m -XX:+UseG1GC -cp /home/user/pqcli/pqcli-main/target/pqcli-0.1.0.jar:/home/user/pqcli/benchmarks/.build/industrial pqcli.IndustrialBenchmarkRunner --algo Ed25519,ML-DSA:65 --algo-tag hybrid-ed25519-mldsa65 --operation sign-intermediate-ca --warmup 5 --iterations 100 --out /home/user/pqcli/benchmarks/results/20260517_130138/industrial/hybrid-ed25519-mldsa65/sign-intermediate-ca --staging /home/user/pqcli/benchmarks/.staging/20260517_130138/industrial/hybrid-ed25519-mldsa65/sign-intermediate-ca"
+	User time (seconds): 8.41
+	System time (seconds): 0.51
+	Percent of CPU this job got: 76%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.65
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 225332
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 18759
+	Voluntary context switches: 3478
+	Involuntary context switches: 3726
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1768
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
