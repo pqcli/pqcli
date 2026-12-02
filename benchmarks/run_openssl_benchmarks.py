@@ -278,6 +278,7 @@ class RunResult:
     stdout_path: Optional[Path] = None
     stderr_path: Optional[Path] = None
     timev_path: Optional[Path] = None
+    python_wall_time_ms: Optional[float] = None
 
 
 # ── Parse functions (from run_macro_benchmarks.py) ────────────────────────────
@@ -366,12 +367,15 @@ def run_timed(
 
     exit_code = -1
     with open(stdout_file, 'wb') as fout, open(stderr_file, 'wb') as ferr:
-        try:
-            proc = subprocess.run(wrapped, stdout=fout, stderr=ferr,
-                                  timeout=timeout_s)
-            exit_code = proc.returncode
-        except subprocess.TimeoutExpired:
-            log.warning('Timeout after %ds for %s', timeout_s, iter_tag)
+        t0_ns = time.perf_counter_ns()
+        # No timeout= here: Python's polling/backoff wait (used when timeout is
+        # specified) adds 10-70 ms of non-deterministic overhead that distorts
+        # perf_counter_ns timing for short operations.  Blocking waitpid is used
+        # instead.  timeout_s is kept in the signature for API compatibility.
+        proc = subprocess.run(wrapped, stdout=fout, stderr=ferr)
+        exit_code = proc.returncode
+        t1_ns = time.perf_counter_ns()
+    python_wall_time_ms = (t1_ns - t0_ns) / 1_000_000
 
     timev_dest = log_dir / 'timev' / f'{iter_tag}.txt'
     if timev_file.exists():
@@ -390,6 +394,7 @@ def run_timed(
         stdout_path=stdout_file,
         stderr_path=stderr_file,
         timev_path=timev_dest if timev_dest.exists() else None,
+        python_wall_time_ms=python_wall_time_ms,
     )
 
 
@@ -691,7 +696,7 @@ OPENSSL_MEAS_FIELDS = [
     'algo_tag', 'openssl_algorithm', 'certificate_mode',
     'comparability_class',
     'iter_index', 'warmup', 'success', 'exit_code',
-    'wall_time_ms', 'peak_rss_kb',
+    'wall_time_ms', 'python_wall_time_ms', 'peak_rss_kb',
     'user_cpu_s', 'sys_cpu_s', 'cpu_pct',
     'context_switches', 'page_faults',
     'error', 'stdout_path', 'stderr_path', 'timev_path',
@@ -774,6 +779,7 @@ class ResultWriter:
             'success':                    success,
             'exit_code':                  result.exit_code,
             'wall_time_ms':               result.wall_time_ms if result.wall_time_ms is not None else '',
+            'python_wall_time_ms':        result.python_wall_time_ms if result.python_wall_time_ms is not None else '',
             'peak_rss_kb':                result.peak_rss_kb if result.peak_rss_kb is not None else '',
             'user_cpu_s':                 result.user_cpu_s if result.user_cpu_s is not None else '',
             'sys_cpu_s':                  result.sys_cpu_s if result.sys_cpu_s is not None else '',
@@ -1114,10 +1120,10 @@ def run_op_iterations(
 
     with (open(op_dir / 'warmup_iterations.csv', 'w', newline='') as wf,
           open(op_dir / 'iterations.csv', 'w', newline='') as mf):
-        wcsv = csv.DictWriter(wf, fieldnames=['iter_index', 'warmup', 'exit_code',
-                                              'wall_time_ms', 'peak_rss_kb', 'error'])
-        mcsv = csv.DictWriter(mf, fieldnames=['iter_index', 'warmup', 'exit_code',
-                                              'wall_time_ms', 'peak_rss_kb', 'error'])
+        _iter_fields = ['iter_index', 'warmup', 'exit_code',
+                        'wall_time_ms', 'python_wall_time_ms', 'peak_rss_kb', 'error']
+        wcsv = csv.DictWriter(wf, fieldnames=_iter_fields)
+        mcsv = csv.DictWriter(mf, fieldnames=_iter_fields)
         wcsv.writeheader(); mcsv.writeheader()
 
         for idx in range(total):
@@ -1134,8 +1140,9 @@ def run_op_iterations(
             row = {
                 'iter_index': meas_idx, 'warmup': '1' if is_w else '0',
                 'exit_code': result.exit_code,
-                'wall_time_ms': result.wall_time_ms or '',
-                'peak_rss_kb': result.peak_rss_kb or '',
+                'wall_time_ms': result.wall_time_ms if result.wall_time_ms is not None else '',
+                'python_wall_time_ms': result.python_wall_time_ms if result.python_wall_time_ms is not None else '',
+                'peak_rss_kb': result.peak_rss_kb if result.peak_rss_kb is not None else '',
                 'error': '' if result.exit_code == 0 else f'exit {result.exit_code}',
             }
             (wcsv if is_w else mcsv).writerow(row)
@@ -1351,7 +1358,7 @@ def build_metadata(
         'algo_tags': algo_tags,
         'warmup_iterations': warmup,
         'measured_iterations': measured,
-        'measurement_tool': '/usr/bin/time -v',
+        'measurement_tool': 'python perf_counter_ns() (blocking wait, no timeout) around /usr/bin/time -v subprocess; wall_time_ms from /usr/bin/time Elapsed field (10 ms resolution preserved)',
         'comparability_class': 'partial',
         'comparability_note': (
             'OpenSSL macro rows include native process startup (openssl CLI launch). '

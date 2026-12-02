@@ -544,6 +544,10 @@ def aggregate_openssl(results_dir: Path) -> None:
         'wall_time_min_ms', 'wall_time_max_ms',
         'wall_time_q1_ms', 'wall_time_q3_ms',
         'wall_time_p95_ms', 'wall_time_p99_ms',
+        'python_wall_time_mean_ms', 'python_wall_time_median_ms', 'python_wall_time_stddev_ms',
+        'python_wall_time_min_ms', 'python_wall_time_max_ms',
+        'python_wall_time_q1_ms', 'python_wall_time_q3_ms',
+        'python_wall_time_p95_ms', 'python_wall_time_p99_ms',
         'peak_rss_mean_kb', 'peak_rss_median_kb', 'peak_rss_stddev_kb',
         'peak_rss_min_kb', 'peak_rss_max_kb',
         'peak_rss_q1_kb', 'peak_rss_q3_kb',
@@ -584,10 +588,12 @@ def aggregate_openssl(results_dir: Path) -> None:
         szw.writeheader()
 
         for (algo_tag, cert_mode, op, algo_src, profile), rows in sorted(rows_by_key.items()):
-            wall = [v for r in rows if (v := _float(r.get('wall_time_ms', ''))) is not None]
-            rss  = [v for r in rows if (v := _float(r.get('peak_rss_kb', ''))) is not None]
-            wsum = summarize(wall)
-            rsum = summarize(rss)
+            wall  = [v for r in rows if (v := _float(r.get('wall_time_ms', ''))) is not None]
+            pwall = [v for r in rows if (v := _float(r.get('python_wall_time_ms', ''))) is not None]
+            rss   = [v for r in rows if (v := _float(r.get('peak_rss_kb', ''))) is not None]
+            wsum  = summarize(wall)
+            pwsum = summarize(pwall)
+            rsum  = summarize(rss)
 
             sw.writerow({
                 'algo_tag': algo_tag, 'certificate_mode': cert_mode,
@@ -603,6 +609,15 @@ def aggregate_openssl(results_dir: Path) -> None:
                 'wall_time_q3_ms':     wsum['q3'],
                 'wall_time_p95_ms':    wsum['p95'],
                 'wall_time_p99_ms':    wsum['p99'],
+                'python_wall_time_mean_ms':   pwsum['mean'],
+                'python_wall_time_median_ms': pwsum['median'],
+                'python_wall_time_stddev_ms': pwsum['stddev'],
+                'python_wall_time_min_ms':    pwsum['min'],
+                'python_wall_time_max_ms':    pwsum['max'],
+                'python_wall_time_q1_ms':     pwsum['q1'],
+                'python_wall_time_q3_ms':     pwsum['q3'],
+                'python_wall_time_p95_ms':    pwsum['p95'],
+                'python_wall_time_p99_ms':    pwsum['p99'],
                 'peak_rss_mean_kb':    rsum['mean'],
                 'peak_rss_median_kb':  rsum['median'],
                 'peak_rss_stddev_kb':  rsum['stddev'],
