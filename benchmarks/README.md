@@ -2,6 +2,9 @@
 
 Benchmarks for classical, PQC, composite, hybrid, and dual/RFC 9763 certificate workflows.
 
+The runs used in the paper and the exact commands to repeat them are in
+[paper-data/](../paper-data/README.md). In this document, `pqcli-main/` is the root of this repository.
+
 ## Benchmark Suite Methodology
 
 Four suites with different cost models. Do not mix timing fields across suites without context.
@@ -48,7 +51,7 @@ availability from the JVM/BC path. Comparability is limited; see `metadata.json`
 
 ## Prerequisites
 
-- JDK 17+ on PATH
+- JDK 21+ on PATH
 - Maven 3.6+ on PATH
 - Python 3.8+
 - `/usr/bin/time -v` (GNU time, standard on Debian/Ubuntu)
@@ -78,7 +81,8 @@ Pass `--jar <path>` to override JAR discovery.
 ## Macro benchmark (run_macro_benchmarks.py)
 
 Measures CLI wall time, peak RSS, and software/runtime metrics.
-Includes JVM startup overhead (~100–400ms per invocation).
+Includes the start-up of Java and Bouncy Castle in every invocation (about 2.9 s in the setup of the
+paper).
 
 ### Run profiles
 

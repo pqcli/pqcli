@@ -16,13 +16,13 @@ The goal is to create an easily usable interface to carry out cryptographic oper
 
 ## Building
 
-Uses Maven with JDK 23.
+Requires JDK 21 or later and Maven.
 
 ```shell
 mvn clean package
 ```
 
-This generates a complete .jar file in the `/target` dir.
+This runs the unit tests and creates `target/pqcli-0.1.0.jar`, which includes all dependencies (Bouncy Castle 1.84, picocli 4.7.6).
 
 ## Usage
 
@@ -32,32 +32,32 @@ Examples
 
 Generate a self-signed PQC X.509 Certificate using a ML-DSA key pair (FIPS 204 / RFC 9881):
 ```
-java -jar .\target\pqcli-0.1.0.jar cert -newkey ML-DSA:65 -subj CN=Solanum
+java -jar target/pqcli-0.1.0.jar cert -newkey ML-DSA:65 -subj CN=Solanum
 ```
 
 Generate a self-signed alternate-signature certificate (X.509 alternate-signature mechanism, ITU-T X.509 / ISO/IEC 9594-8) with RSA as primary and ML-DSA-65 as alternative:
 ```
-java -jar .\target\pqcli-0.1.0.jar cert -newkey RSA:3072,ML-DSA:65
+java -jar target/pqcli-0.1.0.jar cert -newkey RSA:3072,ML-DSA:65
 ```
 
-Generate a self-signed composite certificate with RSA and ML-DSA (draft-ietf-lamps-pq-composite-sigs named-combination; PKIX-arc OID):
+Generate a self-signed composite certificate with RSA and ML-DSA (named combination with an OID from RFC 10073):
 ```
-java -jar .\target\pqcli-0.1.0.jar cert -newkey RSA:3072_ML-DSA:65
+java -jar target/pqcli-0.1.0.jar cert -newkey RSA:3072_ML-DSA:65
 ```
 
 Generate a SPHINCS+ (SLH-DSA) keypair with SHA2-192f parameters:
 ```
-java -jar .\target\pqcli-0.1.0.jar key -t slh-dsa:192f
+java -jar target/pqcli-0.1.0.jar key -t slh-dsa:192f
 ```
 
 Examine an existing certificate in PEM format:
 ```
-java -jar .\target\pqcli-0.1.0.jar view certificate.pem
+java -jar target/pqcli-0.1.0.jar view certificate.pem
 ```
 
 Non-practical example of a hybrid certificate combining an RSA+ML-DSA composite primary key with an EC+ML-DSA composite alt key:
 ```
-java -jar .\target\pqcli-0.1.0.jar cert -newkey rsa:3072_mldsa:65,ec:secp384r1_mldsa:87
+java -jar target/pqcli-0.1.0.jar cert -newkey rsa:3072_mldsa:65,ec:secp384r1_mldsa:87
 ```
 
 ### 3-Tier PKI Workflow
@@ -143,7 +143,7 @@ The issuer certificate must have `BasicConstraints CA=true` and `KeyUsage keyCer
 
 #### `verify` command — one-link vs chain mode
 
-**One-link mode** (existing behavior, unchanged):
+**One-link mode**:
 ```shell
 pqcli verify -in cert.pem                    # self-signed
 pqcli verify -in cert.pem -CAfile issuer.pem # one issuer
@@ -171,7 +171,7 @@ The issuer's algorithm determines the signature on each issued certificate indep
 
 #### RFC 9763 Related Certificates workflow
 
-pqcli implements RFC 9763 (Proposed Standard) for linking two certificates (e.g. a classical and a PQC cert for the same entity) via a hash binding and proof-of-possession.
+pqcli can link two certificates of the same entity (e.g. a classical and a PQC one) as described in RFC 9763 (Proposed Standard). It implements the request attribute, the certificate extension and the hash binding, but not all checks that RFC 9763 requires of a CA (see Stage 4).
 
 **Stage 3 — generate a CSR with a `relatedCertRequest` attribute:**
 ```shell
@@ -182,12 +182,14 @@ pqcli csr -newkey RSA:3072 -subj /CN=entity \
 ```
 Adds attribute OID `1.2.840.113549.1.9.16.2.60` with certID, timestamp, location URI, and a PoP signature. Only valid for single-algorithm CSRs (not composite or hybrid).
 
-**Stage 4 — CA signs the CSR and issues a cert with the `RelatedCertificate` extension (compliant issuance):**
+**Stage 4 — CA signs the CSR and issues a cert with the `RelatedCertificate` extension (request-based issuance):**
 ```shell
 pqcli sign -csr rc_csr.pem -CAcert ca_cert.pem -CAkey ca_private_key.pem \
   --related-cert classical_cert.pem
 ```
-The CA verifies the `relatedCertRequest` attribute PoP before issuing. Adds OID `1.3.6.1.5.5.7.1.36` to the issued certificate. Leaf profile only.
+Before issuing, pqcli checks that the request refers to the supplied certificate and verifies the `relatedCertRequest` PoP. Adds OID `1.3.6.1.5.5.7.1.36` to the issued certificate. Leaf profile only.
+
+This is not a fully RFC 9763-compliant issuing process, even though version 0.1.0 prints "RFC 9763-compliant issuance path completed". The related certificate is read from a local file instead of being retrieved from the request's URI, and pqcli does not validate its certification path, check how recent the request time is, or check that the related certificate contains the key usages of the new certificate.
 
 **Stage 2 — test mode: add the extension without PoP verification (not RFC 9763-compliant issuance):**
 ```shell
@@ -257,9 +259,14 @@ It is provided for keypair generation and A/B testing only.
 - **ML-DSA**: FIPS 204 / RFC 9881. OIDs `2.16.840.1.101.3.4.3.17/18/19` are standards-track.
 - **SLH-DSA**: FIPS 205 / RFC 9909. Pure variants only; HashSLH-DSA / HashML-DSA prehash variants are out of scope.
 - **Alternate-signature certificates** (`RSA:3072,ML-DSA:65` syntax): use X.509 alternate-signature extensions (OIDs `2.5.29.72/73/74`) defined in ITU-T X.509 / ISO/IEC 9594-8. Verification uses the BC-specific `isAlternativeSignatureValid()` API. This is distinct from the IETF composite-signatures draft.
-- **RFC 9763 related certificates** (Proposed Standard, June 2025): pqcli implements Stages 2–4 — `relatedCertRequest` CSR attribute generation (Stage 3), CA-side PoP verification and `RelatedCertificate` extension issuance (Stage 4), and hash-binding test mode (Stage 2, not compliant issuance). See RFC 9763 workflow section above.
-- **Composite certificates** (`RSA:3072_ML-DSA:65` syntax): experimental (draft, not RFC). Uses BC 1.84 named-combination API, emitting PKIX-arc OIDs (`1.3.6.1.5.5.7.6.*`) per draft-ietf-lamps-pq-composite-sigs-18. Only ML-DSA-based named combinations from the active draft are supported; other composites are rejected. RSA composite defaults to the PSS variant.
+- **RFC 9763 related certificates** (Proposed Standard, June 2025): pqcli implements Stages 2–4 — `relatedCertRequest` CSR attribute generation (Stage 3), CA-side PoP verification and `RelatedCertificate` extension issuance (Stage 4, without the remaining CA checks of RFC 9763), and hash-binding test mode (Stage 2). See RFC 9763 workflow section above.
+- **Composite certificates** (`RSA:3072_ML-DSA:65` syntax): experimental. Uses the named combinations of BC 1.84, which was released before RFC 10073. The OIDs (`1.3.6.1.5.5.7.6.*`) were checked against draft-ietf-lamps-pq-composite-sigs-18 and are those that RFC 10073 has since assigned to the same combinations; the key and signature encodings have not been checked against the final RFC. Only ML-DSA-based named combinations are supported; other composites are rejected. RSA composite defaults to the PSS variant.
 
-## Acknowledgements
+## Paper and measurement data
 
-PQCLI is partially funded as a part of the [Trustpoint](https://industrial-security.io) project sponsored by the German Federal Ministry of Education and Research.
+Version 0.1.0 is the version evaluated in our paper. Everything needed to check the results is in this repository:
+
+- [paper-data/](paper-data/README.md): measurement data, interoperability results and how to repeat the measurements
+- [benchmarks/](benchmarks/README.md): benchmark scripts
+- [pqcli_openssl_interop_once.py](pqcli_openssl_interop_once.py): interoperability tests between pqcli and OpenSSL
+- `src/test/`: unit tests
