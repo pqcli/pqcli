@@ -1,0 +1,50 @@
+=== A. Selbstsignaturen
+Zertifikat                       orig+flag  manip_ohne   manip+flag Grund
+RSA_3072                         OK         OK           REJECT     certificate signature failure
+EC_secp256r1                     OK         OK           REJECT     certificate signature failure
+Ed25519                          OK         OK           REJECT     certificate signature failure
+ML-DSA_44                        OK         OK           REJECT     certificate signature failure
+ML-DSA_65                        OK         OK           REJECT     certificate signature failure
+ML-DSA_87                        OK         OK           REJECT     certificate signature failure
+SLH-DSA_128s                     OK         OK           REJECT     certificate signature failure
+SLH-DSA_128f                     OK         OK           REJECT     certificate signature failure
+SLH-DSA_shake-128s               OK         OK           REJECT     certificate signature failure
+SLH-DSA_shake-128f               OK         OK           REJECT     certificate signature failure
+hybrid_RSA_3072_ML-DSA_65        OK         OK           REJECT     certificate signature failure
+hybrid_Ed25519_ML-DSA_65         OK         OK           REJECT     certificate signature failure
+hybrid_EC_secp384r1_ML-DSA_65    OK         OK           REJECT     certificate signature failure
+=== B. Provider
+  default
+    name: OpenSSL Default Provider
+    version: 3.5.6
+    build info: 3.5.6
+      name: pointer to a UTF8 encoded string (arbitrary size)
+      version: pointer to a UTF8 encoded string (arbitrary size)
+  oqsprovider
+    name: OpenSSL OQS Provider
+    version: 0.12.0-dev
+    build info: OQS Provider v.0.12.0-dev (c2953ad) based on liboqs v.0.15.0
+      name: pointer to a UTF8 encoded string (arbitrary size)
+      version: pointer to a UTF8 encoded string (arbitrary size)
+	liboqs.so.9 => /opt/oqs/lib/liboqs.so.9 (0x00007f2113800000)
+=== C. Originalausgaben und Umgebung
+pqcli_openssl_interop_once.py:12:    OPENSSL_MODULES path to OQS provider .so directory
+pqcli_openssl_interop_once.py:36:OPENSSL_MODULES = os.environ.get("OPENSSL_MODULES", "/opt/oqs-src/oqs-provider/build/lib")
+pqcli_openssl_interop_once.py:134:    env["OPENSSL_MODULES"] = OPENSSL_MODULES
+pqcli_openssl_interop_once.py:1268:    rprint(f"OPENSSL_MODULES: {OPENSSL_MODULES}")
+[interop_once_20260602_145044/raw/0011_ossl_verify_RSA:3072.stderr]
+[interop_once_20260602_145044/raw/0011_ossl_verify_RSA:3072.stdout]
+interop_once_20260602_145044/artifacts/p2o_RSA_3072_certificate.pem: OK
+[interop_once_20260602_145044/raw/0051_ossl_verify_ML-DSA:65.stderr]
+[interop_once_20260602_145044/raw/0051_ossl_verify_ML-DSA:65.stdout]
+interop_once_20260602_145044/artifacts/p2o_ML-DSA_65_certificate.pem: OK
+[interop_once_20260602_145044/raw/0087_ossl_verify_hybrid_RSA:3072,ML-DSA:65.stderr]
+[interop_once_20260602_145044/raw/0087_ossl_verify_hybrid_RSA:3072,ML-DSA:65.stdout]
+interop_once_20260602_145044/artifacts/p2o_hybrid_RSA_3072_ML-DSA_65_certificate.pem: OK
+=== D. Builds
+java -jar /home/user/pqcli/pqcli-main/target/pqcli-0.1.0.jar --version
+PQCLI 0.1.0
+-rw-rw-r-- 1 server server 13482076 2026-05-17 12:52 /home/user/pqcli/benchmarks/micro/target/pqcli-bench-micro.jar
+-rw-rw-r-- 1 server server 10395839 2026-05-27 09:15 target/pqcli-0.1.0.jar
+gemeinsam 11 verschieden 0 nur_alt 22 nur_neu 0
+
