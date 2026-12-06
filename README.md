@@ -5,6 +5,8 @@
 
 [![Read the paper](https://img.shields.io/badge/Read_our_Research_Paper-preprint-yellow)](https://arxiv.org/abs/2505.04333)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24905873.svg)](https://doi.org/10.5281/zenodo.24905873)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 </div>
